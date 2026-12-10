@@ -1,7 +1,7 @@
 <script lang="ts">
 	import './layout.css';
 	import { dev } from '$app/env';
-	import favicon from '#lib/assets/icon.png';
+	import favicon from '#lib/assets/favicon.svg';
 	import { injectAnalytics } from '@vercel/analytics/sveltekit';
 
 	injectAnalytics({ mode: dev ? 'development' : 'production' });
@@ -10,7 +10,7 @@
 </script>
 
 <svelte:head>
-	<title>ShindoClient Cdn</title>
+	<title>ShindoClient | CDN</title>
 	<meta name="description" content="Shindo Client custom cdn for assets and more!">
 	<link rel="icon" type="image/png" href={favicon}>
 </svelte:head>
