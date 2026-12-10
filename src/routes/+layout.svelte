@@ -1,5 +1,5 @@
 <script lang="ts">
-	import '../app.css';
+	import './layout.css';
 	import { dev } from '$app/env';
 	import favicon from '#lib/assets/icon.png';
 	import { injectAnalytics } from '@vercel/analytics/sveltekit';
