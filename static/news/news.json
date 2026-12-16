@@ -1,0 +1,12 @@
+{
+    "news": [
+        {
+            "title": "Shindo Client 6 !!!",
+            "Author": "MikiDevAHM",
+            "unixtime": 1797427192,
+            "subtitle": "A grand new beginning",
+            "body": "After a long time without updates, ShindoClient is back, with its code completely rebuilt based on the latest features of GlideClient.",
+            "img": ""
+        }
+    ]
+}
