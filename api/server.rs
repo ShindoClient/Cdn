@@ -1,8 +1,3 @@
-//! Backend entry point.
-//!
-//! - On Vercel (`VERCEL` is set): runs as a Vercel Function via `vercel_runtime`.
-//! - Locally: starts a regular HTTP server on 127.0.0.1:3001 (Vite proxies /api to it).
-
 use tower::ServiceBuilder;
 use vercel_runtime::{Error, axum::VercelLayer};
 

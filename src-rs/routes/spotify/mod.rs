@@ -1,18 +1,17 @@
 use axum::Router;
-use axum::routing::get;
+use axum::routing::{get, post};
 
-mod common;
+mod authorize;
 mod callback;
+mod common;
 mod refresh;
 mod token;
 
-/// Spotify OAuth routes.
-///
-/// Mount at the API root to expose `/callback`, `/refresh`, and `/token`,
-/// or nest this router under a prefix such as `/spotify`.
+/// Spotify OAuth and token routes.
 pub fn router() -> Router {
     Router::new()
+        .route("/authorize", get(authorize::handler))
         .route("/callback", get(callback::handler))
-        .route("/refresh", get(refresh::handler))
-        .route("/token", get(token::handler))
+        .route("/refresh", post(refresh::handler))
+        .route("/token", post(token::handler))
 }
