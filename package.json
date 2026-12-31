@@ -14,7 +14,7 @@
     "fmt": "cargo fmt"
   },
   "devDependencies": {
-    "@lucide/svelte": "^1.89.0",
+    "@lucide/svelte": "^1.96.0",
     "@sveltejs/adapter-vercel": "^7.0.5",
     "@sveltejs/kit": "^3.5.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
